@@ -1,4 +1,4 @@
-# 📁 gen-structure
+# 📁 create-instant-file-structure
 
 A simple CLI tool that generates files and folders from a tree-like text structure.  
 Perfect for bootstrapping project directories fast from a single paste.
@@ -8,7 +8,7 @@ Perfect for bootstrapping project directories fast from a single paste.
 ## 📦 Installation
 
 ```bash
-npm install -g gen-structure
+npm install -g create-instant-file-structure
 ```
 
 ---
@@ -16,7 +16,7 @@ npm install -g gen-structure
 ## 🚀 Usage
 
 ```bash
-gen-structure
+create-structure
 ```
 
 Paste a structure like this into the terminal:
@@ -41,7 +41,7 @@ It will create this exact structure in your current directory.
 ## ✅ Example
 
 ```bash
-gen-structure
+create-structure
 ```
 
 ```
